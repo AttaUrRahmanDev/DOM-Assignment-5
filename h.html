@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  /* 1. Style the box */
+  dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: sans-serif;
+  }
+
+  /* 2. Darken the background */
+  dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  /* 3. Style the button */
+  dialog button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Button to trigger the alert -->
+  <button onclick="myAlert.showModal()">Show Alert</button>
+
+  <!-- The custom alert box -->
+  <dialog id="myAlert">
+    <p>This is a styled alert!</p>
+    <button onclick="myAlert.close()">OK</button>
+  </dialog>
+
+</body>
+</html>
